@@ -1,6 +1,6 @@
 # Angelo Cassano
 
-**1,412 merged pull requests since April 2026, shipped solo.**
+**1,412 merged pull requests since April 2026.**
 
 I build News Gurus: automated market news, live charts and research, posting around the clock.
 
